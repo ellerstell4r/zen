@@ -1,0 +1,9 @@
+*.pyc
+*.session*
+*.sqlite3
+__pycache__/
+.env
+.zed
+.ropeproject
+venv/
+configuration.yml

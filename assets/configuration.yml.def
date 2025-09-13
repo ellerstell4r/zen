@@ -1,0 +1,13 @@
+#
+# <! configuration.yml !>
+#
+
+# rename this configuration file from .yml.def to .yml
+
+zen:
+  prefix: "."
+
+creds:
+  session-name: "zen-session"
+  id: 123456789 # set to your api_id value
+  hash: "abcdefg123456789" # set to your api_hash value
